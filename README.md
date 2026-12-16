@@ -48,7 +48,7 @@ ECO346-A2-FA24-BED-091/
 
 ![Figure 1](figures/fig1_ranking_slopegraph.svg)
 
-**Answer (119 words).** Changing the indicators moved my countries more than changing the formula. The average rank change was 5.0 places for I1 to I3 but only 2.8 places for I1 to I2. Pakistan fell 12 places (116 to 128) when women's labour force participation was added, because its score there is only 0.24. Qatar fell 8 places under the geometric mean because its tertiary score (0.43) is low. The first five indicators are strongly correlated (rho about 0.7 to 0.9), so countries good on one are usually good on all, and the type of mean matters little. Women's participation is almost uncorrelated with them, so it adds new information. Caveat: a league table shows order, not the size of the gaps.
+**Answer.** Changing the indicators moved my countries more than changing the formula. The average rank change was 5.0 places for I1 to I3 but only 2.8 places for I1 to I2. Pakistan fell 12 places (116 to 128) when women's labour force participation was added, because its score there is only 0.24. Qatar fell 8 places under the geometric mean because its tertiary score (0.43) is low. The first five indicators are strongly correlated (rho about 0.7 to 0.9), so countries good on one are usually good on all, and the type of mean matters little. Women's participation is almost uncorrelated with them, so it adds new information. Caveat: a league table shows order, not the size of the gaps.
 
 ---
 ## Question 2: How the indicators move together, and where my countries break the pattern
@@ -59,7 +59,7 @@ ECO346-A2-FA24-BED-091/
 
 **Least correlated indicator: women's labour force participation (`lfp_female`)**, mean absolute Spearman correlation 0.04.
 
-**Answer (128 words).** (i) Women's labour force participation is the least correlated indicator: its average absolute correlation with the other seven is only 0.04. So it does not measure the same thing as income or health. Adding it to an index brings in a different dimension, and it can reorder countries for reasons unrelated to development, as it did for Pakistan. (ii) Qatar departs from the pattern. Its GDP score is the top (1.00), but its tertiary enrollment score is only 0.43, below the world median of 0.54, even though GDP and tertiary enrollment have a correlation of 0.76. (iii) I chose small multiples. They make each country's own shape easy to see against the world median. They make direct comparison between countries harder, because the bars sit in separate panels.
+**Answer.** (i) Women's labour force participation is the least correlated indicator: its average absolute correlation with the other seven is only 0.04. So it does not measure the same thing as income or health. Adding it to an index brings in a different dimension, and it can reorder countries for reasons unrelated to development, as it did for Pakistan. (ii) Qatar departs from the pattern. Its GDP score is the top (1.00), but its tertiary enrollment score is only 0.43, below the world median of 0.54, even though GDP and tertiary enrollment have a correlation of 0.76. (iii) I chose small multiples. They make each country's own shape easy to see against the world median. They make direct comparison between countries harder, because the bars sit in separate panels.
 
 ---
 ## Question 3: One country, four views (United Kingdom, 1950-2022)
@@ -70,7 +70,7 @@ ECO346-A2-FA24-BED-091/
 - **Base year:** 1950 (index = 100)
 - **Average annual growth of GDP per capita, 1950-2022** = 100 x (ln y2022 - ln y1950) / 72 = **1.73%** (y1950 = 11,061; y2022 = 38,407, in 2011 US$)
 
-**Answer (156 words).** (i) Panel (b), the log axis, gives the truer picture. A straight line on a log axis means a constant growth rate, while panel (a) makes growth look like it is speeding up. Panel (b) shows the slope became flatter: growth was about 2.39% a year in 1950-73 but only about 0.28% a year in 2007-22. (ii) I chose 1950 because it is the first year, so the index shows total growth since then: 2022 is 347, about 3.5 times the 1950 level. A base year of 2019 would make 2022 look like a fall (98), and 1973 would give 200. The shape stays the same but the story changes. (iii) The moving average dips slightly in 2019 and is flat in 2020 because the 2020 fall enters its window, and it has no values for 2021-22. The HP trend keeps rising smoothly to 2022, since it uses all years, but its end-point is less reliable.
+**Answer.** (i) Panel (b), the log axis, gives the truer picture. A straight line on a log axis means a constant growth rate, while panel (a) makes growth look like it is speeding up. Panel (b) shows the slope became flatter: growth was about 2.39% a year in 1950-73 but only about 0.28% a year in 2007-22. (ii) I chose 1950 because it is the first year, so the index shows total growth since then: 2022 is 347, about 3.5 times the 1950 level. A base year of 2019 would make 2022 look like a fall (98), and 1973 would give 200. The shape stays the same but the story changes. (iii) The moving average dips slightly in 2019 and is flat in 2020 because the 2020 fall enters its window, and it has no values for 2021-22. The HP trend keeps rising smoothly to 2022, since it uses all years, but its end-point is less reliable.
 
 ---
 ## Question 4: My countries among the world's trajectories
