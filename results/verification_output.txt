@@ -1,0 +1,10 @@
+n_countries_Q1_Q2            check=137  saved=137  OK
+n_countries_Q3_Q4            check=141  saved=141  OK
+UK_rank_I1                   check=20  saved=20  OK
+UK_rank_I2                   check=20  saved=20  OK
+UK_rank_I3                   check=18  saved=18  OK
+UK_avg_annual_growth_pct     check=1.73  saved=1.73  OK
+UK_doubling_year             check=1985  saved=1985  OK
+sd_six_1950                  check=1.64  saved=1.64  OK
+sd_six_2022                  check=1.64  saved=1.64  OK
+ALL CHECKS PASSED
